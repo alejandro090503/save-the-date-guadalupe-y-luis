@@ -16,7 +16,7 @@ css += '\n#hero .h-clip{overflow:visible}\n'
 head_end = s.find('</head>'); st = s.rfind('</style>', 0, head_end)
 s = s[:st] + '\n' + css + '\n' + s[st:]
 
-SP = '<div class="sp21" aria-hidden="true"><canvas></canvas><div class="sp-curve"></div><div class="sp-line"></div><div class="sp-line2"></div></div>'
+SP = '<div class="sp21" aria-hidden="true"><div class="sp-fl"></div><div class="sp-hz"></div><canvas></canvas></div>'
 rep('  <div class="h-particles" id="hPart"></div>\n', '  <div class="h-particles" id="hPart"></div>\n  <canvas class="cst" data-modo="trazar" aria-hidden="true"></canvas>\n')
 rep('    <div class="gline" style="margin-top:28px" id="hLine"></div>', '    <div id="hLine">' + SP.replace('class="sp21"', 'class="sp21" style="margin-top:14px"') + '</div>')
 rep('<footer id="footer">\n', '<footer id="footer">\n  <canvas class="cst" data-modo="apagar" aria-hidden="true"></canvas>\n')
