@@ -2389,7 +2389,44 @@ section#sobres{
 /* STD: "Save the Date" protagonista en la portada */
 #hero .h-we{font-family:'Cinzel',serif!important;font-weight:600!important;font-size:clamp(17px,4.8vw,20px)!important;letter-spacing:.32em!important;color:#F4F6FA!important;opacity:1;text-shadow:0 2px 12px rgba(0,8,30,.85),0 0 2px rgba(0,8,30,.9);margin-bottom:6px}
 #hero .h-city{font-size:15px;font-weight:600;color:#E6EAF0}
-  </style>
+  
+/* ═══ FIRMA · constelación + Sparkles 21st (plata) ═══ */
+canvas.cst{position:absolute;pointer-events:none;z-index:2}
+#hero canvas.cst{left:0;right:0;bottom:6%;height:58%;width:100%;opacity:.8;
+  -webkit-mask-image:radial-gradient(75% 70% at 50% 50%,#000 45%,transparent 100%);mask-image:radial-gradient(75% 70% at 50% 50%,#000 45%,transparent 100%)}
+#footer{position:relative;isolation:isolate;overflow-x:clip;background:radial-gradient(at 50% 30%,rgba(192,198,208,.06),transparent 50%),linear-gradient(to bottom,rgba(11,36,87,0) 0%,rgba(11,36,87,.55) 40%,#071C4A 100%)!important}
+#footer canvas.cst{left:0;right:0;top:0;height:62%;width:100%;z-index:0;opacity:.75;
+  -webkit-mask-image:radial-gradient(70% 70% at 50% 45%,#000 40%,transparent 100%);mask-image:radial-gradient(70% 70% at 50% 45%,#000 40%,transparent 100%)}
+#footer > *:not(canvas):not(.lp-niebla):not(.lp-caida){position:relative;z-index:3}
+
+.sp21{position:relative;width:100%;max-width:340px;height:96px;margin:18px auto 0;pointer-events:none}
+.sp21 .sp-line{position:absolute;left:50%;top:0;transform:translateX(-50%);height:2px;width:78%;z-index:3;
+  background:linear-gradient(90deg,transparent,#AEB4C0 30%,#FFFFFF 50%,#AEB4C0 70%,transparent);box-shadow:0 0 22px 4px rgba(200,212,236,.5)}
+.sp21 .sp-line2{position:absolute;left:50%;top:0;transform:translateX(-50%);height:6px;width:32%;margin-top:-2px;z-index:3;
+  background:linear-gradient(90deg,transparent,#FFFFFF,transparent);filter:blur(4px)}
+.sp21 canvas{position:absolute;left:0;right:0;top:0;height:100%;width:100%;
+  -webkit-mask-image:radial-gradient(60% 80% at 50% 0%,#000 30%,transparent 100%);mask-image:radial-gradient(60% 80% at 50% 0%,#000 30%,transparent 100%)}
+.sp21 .sp-curve{position:absolute;left:-12%;right:-12%;top:5px;height:200%;border-radius:50% 50% 0 0;z-index:2;
+  background:radial-gradient(120% 60% at 50% 0%,rgba(6,26,69,.0),rgba(6,26,69,0) 60%);box-shadow:0 -8px 26px -12px rgba(200,212,236,.45)}
+
+/* Nombres sin script (serif de la plantilla); el "&" queda en script */
+#hero .h-name{font-family:'Playfair Display',serif!important;font-weight:600!important;font-size:clamp(38px,10.6vw,48px)!important;letter-spacing:.015em;line-height:1.12}
+.ft-nms{font-family:'Playfair Display',serif!important;font-weight:600!important;font-size:clamp(28px,8vw,36px)!important;line-height:1.25!important;letter-spacing:.01em}
+#invite .heading{font-family:'Playfair Display',serif!important;font-weight:600!important;font-size:clamp(32px,9vw,40px)!important;line-height:1.2!important}
+.fam-name{font-family:'Playfair Display',serif!important;font-weight:500!important;font-size:clamp(22px,6.2vw,25px)!important;line-height:1.35!important}
+#hero .h-clip.lp-glints{display:inline-block}
+/* loader: estrellas en los vértices de la constelación */
+.ld-star{fill:#FFFFFF;opacity:.2;animation:ldTw 2.6s ease-in-out infinite}
+@keyframes ldTw{0%,100%{opacity:.25}50%{opacity:1}}
+@media(prefers-reduced-motion:reduce){.ld-star{animation:none;opacity:.8}}
+
+#rsvp > .ink-bg,#itinerary > .ink-bg{-webkit-mask-image:linear-gradient(to bottom,transparent 0,#000 18%,#000 72%,transparent 100%);mask-image:linear-gradient(to bottom,transparent 0,#000 18%,#000 72%,transparent 100%)}
+[data-lp-seda],#rsvp,#itinerary,#location,#album,#family,#invite{background:transparent!important}
+#main-content > section,#footer{border-top:0!important;border-bottom:0!important}
+
+#hero .h-clip{overflow:visible}
+
+</style>
 </head>
 <body>
 <canvas id="globalSparkles"></canvas>
@@ -2402,7 +2439,7 @@ section#sobres{
   <svg class="ld-const" viewBox="0 0 375 812" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
     <path d="M40 120 L96 168 L150 140 L196 196 M250 96 L300 150 L338 128 M300 150 L286 214" />
     <path d="M30 660 L84 620 L132 676 L188 640 M250 700 L304 664 L346 716 M304 664 L322 604" />
-  </svg>
+  <circle class="ld-star" cx="40" cy="120" r="2.2" style="animation-delay:-0.0s"/><circle class="ld-star" cx="96" cy="168" r="2.2" style="animation-delay:-0.4s"/><circle class="ld-star" cx="150" cy="140" r="2.2" style="animation-delay:-0.7s"/><circle class="ld-star" cx="196" cy="196" r="2.2" style="animation-delay:-1.1s"/><circle class="ld-star" cx="250" cy="96" r="2.2" style="animation-delay:-1.5s"/><circle class="ld-star" cx="300" cy="150" r="2.2" style="animation-delay:-1.9s"/><circle class="ld-star" cx="338" cy="128" r="2.2" style="animation-delay:-2.2s"/><circle class="ld-star" cx="286" cy="214" r="2.2" style="animation-delay:-2.6s"/><circle class="ld-star" cx="30" cy="660" r="2.2" style="animation-delay:-0.4s"/><circle class="ld-star" cx="84" cy="620" r="2.2" style="animation-delay:-0.7s"/><circle class="ld-star" cx="132" cy="676" r="2.2" style="animation-delay:-1.1s"/><circle class="ld-star" cx="188" cy="640" r="2.2" style="animation-delay:-1.5s"/><circle class="ld-star" cx="250" cy="700" r="2.2" style="animation-delay:-1.8s"/><circle class="ld-star" cx="304" cy="664" r="2.2" style="animation-delay:-2.2s"/><circle class="ld-star" cx="346" cy="716" r="2.2" style="animation-delay:-2.6s"/><circle class="ld-star" cx="322" cy="604" r="2.2" style="animation-delay:-0.3s"/></svg>
   <div class="ld-center">
     <div class="ld-ring">
       <svg viewBox="0 0 220 220" aria-hidden="true">
@@ -2469,6 +2506,7 @@ section#sobres{
   <div class="h-ov"></div>
   <div class="h-frame"></div>
   <div class="h-particles" id="hPart"></div>
+  <canvas class="cst" data-modo="trazar" aria-hidden="true"></canvas>
 
   <div class="h-cnt" id="hCnt">
     <p class="h-we" id="hWe">Save the Date</p>
@@ -2481,7 +2519,7 @@ section#sobres{
     <div class="h-amp-clip"><span class="h-amp foil-text" id="hAmp">&amp;</span></div>
     <div class="h-clip"><span class="h-name foil-text" id="hN2">Luis Alberto</span></div>
 
-    <div class="gline" style="margin-top:28px" id="hLine"></div>
+    <div id="hLine"><div class="sp21" style="margin-top:14px" aria-hidden="true"><canvas></canvas><div class="sp-curve"></div><div class="sp-line"></div><div class="sp-line2"></div></div></div>
 
     <div class="h-date-wrap" id="hDate">
       <p class="h-date">07 · Agosto · 2027</p>
@@ -2667,9 +2705,11 @@ section#sobres{
 
 <!-- 13. FOOTER -->
 <footer id="footer">
+  <canvas class="cst" data-modo="apagar" aria-hidden="true"></canvas>
   <div class="ft-orn">✦ · ✦ · ✦</div>
-  <div class="ft-nms foil-text">Guadalupe &amp; Luis Alberto</div>
-  <div class="gline" style="margin-top:22px"></div>
+  <div class="ft-nms foil-text">Guadalupe &amp;</div>
+  <div class="ft-nms foil-text">Luis Alberto</div>
+  <div class="sp21" aria-hidden="true"><canvas></canvas><div class="sp-curve"></div><div class="sp-line"></div><div class="sp-line2"></div></div>
   <p class="ft-dt">07 · Agosto · 2027</p>
   <p class="ft-note">Ciudad de México<br>Con amor, los novios</p>
 
@@ -4645,6 +4685,116 @@ function toast(msg) {
   hook(A());
   ['pointerdown','touchend','click','keydown'].forEach(function(ev){
     document.addEventListener(ev,onGesture,{capture:true,passive:true});
+  });
+})();
+</script>
+<!-- FIRMA (igual que la invitación) -->
+<script>
+/* ═══ FIRMA · Constelaciones de plata que se trazan (L & G) ═══
+   <canvas class="cst" data-modo="trazar|apagar"></canvas> dentro de un contenedor relative.
+   Estrellas plateadas titilan; en bucle lento se unen con un trazo fino de luz hasta formar L & G.
+   "apagar" (pie): traza una vez por ciclo y se va apagando despacio. Pausa fuera de pantalla. */
+(function(){
+  var RM = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  /* nodos normalizados (0..1) dentro del área útil del canvas */
+  var L = [[.16,.18],[.15,.46],[.155,.74],[.33,.74]];
+  var G = [[.84,.30],[.73,.17],[.60,.22],[.535,.44],[.585,.68],[.72,.76],[.84,.64],[.845,.49],[.73,.49]];
+  var AMP = [[.445,.40],[.47,.52]];
+  var SEGS = [];
+  function add(arr){ for (var i = 0; i < arr.length - 1; i++) SEGS.push([arr[i], arr[i+1]]); }
+  add(L); add(G);
+  var NODES = L.concat(G, AMP);
+
+  function init(cv){
+    var g = cv.getContext('2d'), dpr = Math.min(2, window.devicePixelRatio || 1), W = 0, H = 0, box = null, dust = [], vis = false, t0 = 0, raf = 0;
+    var modo = cv.getAttribute('data-modo') || 'trazar';
+    var lenTot = 0, segLen = [];
+    function size(){
+      var r = cv.getBoundingClientRect(); W = r.width; H = r.height; if (!W || !H) return;
+      cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); g.setTransform(dpr, 0, 0, dpr, 0, 0);
+      var bw = Math.min(W * .86, H * 1.25), bh = bw * .62;
+      box = { x: (W - bw) / 2, y: (H - bh) / 2, w: bw, h: bh };
+      dust = []; var n = Math.round(W * H / 2600);
+      for (var i = 0; i < n; i++) dust.push({ x: Math.random() * W, y: Math.random() * H, r: Math.random() * .9 + .25, ph: Math.random() * 6.3, sp: .5 + Math.random() * 1.6 });
+      lenTot = 0; segLen = SEGS.map(function(s){ var a = P(s[0]), b = P(s[1]), l = Math.hypot(b.x - a.x, b.y - a.y); lenTot += l; return l; });
+    }
+    function P(p){ return { x: box.x + p[0] * box.w, y: box.y + p[1] * box.h }; }
+    function star(x, y, r, a){
+      var gr = g.createRadialGradient(x, y, 0, x, y, r * 5);
+      gr.addColorStop(0, 'rgba(255,255,255,' + a + ')'); gr.addColorStop(.25, 'rgba(226,232,242,' + (a * .55) + ')'); gr.addColorStop(1, 'rgba(192,198,208,0)');
+      g.fillStyle = gr; g.beginPath(); g.arc(x, y, r * 5, 0, 6.283); g.fill();
+      g.globalAlpha = a * .7; g.fillStyle = '#FFFFFF';
+      g.fillRect(x - r * 3.2, y - .35, r * 6.4, .7); g.fillRect(x - .35, y - r * 3.2, .7, r * 6.4);
+      g.globalAlpha = 1;
+    }
+    var CYC = modo === 'apagar' ? 18 : 14;
+    function frame(ts){
+      if (!box) { size(); if (!box) return; }
+      var t = RM ? 7 : ((ts - t0) / 1000) % CYC;
+      g.clearRect(0, 0, W, H);
+      /* polvo de estrellas de fondo */
+      for (var i = 0; i < dust.length; i++){
+        var d = dust[i], a = RM ? .5 : .5 + .5 * Math.sin(ts / 1000 * d.sp + d.ph);
+        g.globalAlpha = a * a * .75; g.fillStyle = i % 4 ? '#E9EDF4' : '#9FB8E8';
+        g.beginPath(); g.arc(d.x, d.y, d.r, 0, 6.283); g.fill();
+      }
+      g.globalAlpha = 1;
+      /* curva de ciclo: aparición 0-1.5 · trazo 1.5-6 · brillo · desvanecer */
+      var stars = Math.min(1, t / 1.5), draw = Math.min(1, Math.max(0, (t - 1.5) / 4.5)), fade = 1;
+      if (modo === 'apagar') { if (t > 7) fade = Math.max(.18, 1 - (t - 7) / 8); }
+      else if (t > 10.5) fade = Math.max(0, 1 - (t - 10.5) / 2.5);
+      if (RM) { stars = 1; draw = 1; fade = 1; }
+      /* trazos */
+      var len = draw * lenTot;
+      g.lineCap = 'round'; g.lineWidth = 1.1;
+      g.shadowColor = 'rgba(214,224,240,.9)'; g.shadowBlur = 8;
+      for (var k = 0; k < SEGS.length && len > 0; k++){
+        var a0 = P(SEGS[k][0]), b0 = P(SEGS[k][1]), f = Math.min(1, len / segLen[k]); len -= segLen[k];
+        var x1 = a0.x + (b0.x - a0.x) * f, y1 = a0.y + (b0.y - a0.y) * f;
+        g.strokeStyle = 'rgba(222,230,242,' + (.62 * fade) + ')';
+        g.beginPath(); g.moveTo(a0.x, a0.y); g.lineTo(x1, y1); g.stroke();
+        if (f < 1 && !RM){ g.shadowBlur = 0; star(x1, y1, 1.6, .95 * fade); g.shadowBlur = 8; }
+      }
+      g.shadowBlur = 0;
+      /* pulso de luz que recorre la figura cuando ya está trazada */
+      var pulse = (!RM && t > 6 && t < 10.5) ? (t - 6) / 4.5 : -1;
+      for (var n = 0; n < NODES.length; n++){
+        var p = P(NODES[n]), tw = RM ? .9 : .72 + .28 * Math.sin(ts / 700 + n * 1.7);
+        var boost = pulse >= 0 ? Math.max(0, 1 - Math.abs(pulse * NODES.length - n) / 1.6) * .6 : 0;
+        star(p.x, p.y, n >= L.length + G.length ? 1.1 : 1.5, Math.min(1, (tw + boost) * stars * (modo === 'apagar' ? Math.max(.35, fade) : 1)));
+      }
+    }
+    function loop(ts){ if (!vis) return; if (!t0) t0 = ts; frame(ts); raf = requestAnimationFrame(loop); }
+    size(); addEventListener('resize', function(){ box = null; });
+    if (RM) { frame(0); return; }
+    new IntersectionObserver(function(es){
+      vis = es[0].isIntersecting; cancelAnimationFrame(raf);
+      if (vis && !document.hidden) raf = requestAnimationFrame(loop);
+    }, { rootMargin: '80px' }).observe(cv);
+    document.addEventListener('visibilitychange', function(){ cancelAnimationFrame(raf); if (vis && !document.hidden) raf = requestAnimationFrame(loop); });
+  }
+  function boot(){ document.querySelectorAll('canvas.cst').forEach(init); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
+})();
+
+/* ═══ Sparkles (21st · efecto 29) en PLATA: línea de luz curva + polvo de estrellas ═══ */
+(function(){
+  var RM = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('.sp21 canvas').forEach(function(cv){
+    var g = cv.getContext('2d'), dpr = Math.min(2, window.devicePixelRatio || 1), W, H, P = [], vis = false, raf = 0;
+    function size(){ var r = cv.getBoundingClientRect(); W = r.width; H = r.height; if (!W) return; cv.width = W * dpr; cv.height = H * dpr; g.setTransform(dpr, 0, 0, dpr, 0, 0);
+      P = []; var n = Math.round(W * H / 110); for (var i = 0; i < n; i++) P.push({ x: Math.random() * W, y: Math.random() * H, r: Math.random() * 1.05 + .25, ph: Math.random() * 6.3, sp: .6 + Math.random() * 2.2, vx: (Math.random() - .5) * .12, vy: -Math.random() * .08 }); }
+    function draw(t){ g.clearRect(0, 0, W, H);
+      for (var i = 0; i < P.length; i++){ var p = P[i];
+        if (!RM){ p.x += p.vx; p.y += p.vy; if (p.x < 0) p.x = W; if (p.x > W) p.x = 0; if (p.y < 0) p.y = H; }
+        var a = RM ? .6 : .5 + .5 * Math.sin(t / 1000 * p.sp + p.ph); g.globalAlpha = a * a; g.fillStyle = i % 5 ? '#F4F7FC' : '#AFC6F0';
+        g.beginPath(); g.arc(p.x, p.y, p.r, 0, 6.283); g.fill(); }
+      g.globalAlpha = 1; }
+    function loop(t){ if (!vis) return; draw(t); raf = requestAnimationFrame(loop); }
+    size(); addEventListener('resize', size);
+    if (RM) { draw(0); return; }
+    new IntersectionObserver(function(es){ vis = es[0].isIntersecting; cancelAnimationFrame(raf); if (vis && !document.hidden) raf = requestAnimationFrame(loop); }).observe(cv);
+    document.addEventListener('visibilitychange', function(){ cancelAnimationFrame(raf); if (vis && !document.hidden) raf = requestAnimationFrame(loop); });
   });
 })();
 </script>
